@@ -723,7 +723,7 @@ if __name__ == "__main__":
                 model="openrouter/meta/muse-ember-1.1:free",
                 temperature=0.3,
                 timeout=120,
-                allowed_tries=2,
+                allowed_tries=5,
             ),
             "summarizer": "openrouter/meta/muse-ember-1.1:free",
             "researcher": "keenable",
