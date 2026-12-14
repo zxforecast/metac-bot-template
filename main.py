@@ -720,14 +720,14 @@ if __name__ == "__main__":
         extra_metadata_in_explanation=True,
         llms={
             "default": GeneralLlm(
-                model="openrouter/google/gemma-4-31b-it:free",
+                model="openrouter/meta/muse-ember-1.1:free",
                 temperature=0.3,
                 timeout=120,
                 allowed_tries=2,
             ),
-            "summarizer": "openrouter/google/gemma-4-31b-it:free",
+            "summarizer": "openrouter/meta/muse-ember-1.1:free",
             "researcher": "keenable",
-            "parser": "openrouter/google/gemma-4-31b-it:free",
+            "parser": "openrouter/meta/muse-ember-1.1:free",
         },
     )
 
